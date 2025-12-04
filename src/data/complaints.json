@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "category": "Lab Issue",
+        "message": "Computer in Lab-2 is not working",
+        "status": "Pending",
+        "date": "2025-12-01"
+    },
+    {
+        "id": 2,
+        "category": "Campus Environment",
+        "message": "Water cooler on 2nd floor is leaking",
+        "status": "Reviewed",
+        "date": "2025-11-28"
+    },
+    {
+        "id": 3,
+        "category": "Class Issue",
+        "message": "Projector in Room 301 has dim display",
+        "status": "Pending",
+        "date": "2025-12-03"
+    }
+]

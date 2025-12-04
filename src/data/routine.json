@@ -1,0 +1,90 @@
+{
+    "updatedOn": "2025-11-25",
+    "schedule": [
+        {
+            "day": "Monday",
+            "periods": [
+                {
+                    "time": "10:00 AM",
+                    "subject": "Mathematics",
+                    "room": "301"
+                },
+                {
+                    "time": "11:00 AM",
+                    "subject": "Physics",
+                    "room": "Lab 1"
+                },
+                {
+                    "time": "01:00 PM",
+                    "subject": "Computer Science ",
+                    "room": "Lab 2"
+                }
+            ]
+        },
+        {
+            "day": "Tuesday",
+            "periods": [
+                {
+                    "time": "10:00 AM",
+                    "subject": "English",
+                    "room": "302"
+                },
+                {
+                    "time": "11:00 AM",
+                    "subject": "Chemistry",
+                    "room": "Lab 3"
+                },
+                {
+                    "time": "02:00 PM",
+                    "subject": "Workshop",
+                    "room": "Workshop A"
+                }
+            ]
+        },
+        {
+            "day": "Wednesday",
+            "periods": [
+                {
+                    "time": "10:00 AM",
+                    "subject": "Computer Science",
+                    "room": "Lab 2"
+                },
+                {
+                    "time": "12:00 PM",
+                    "subject": "Mathematics",
+                    "room": "301"
+                }
+            ]
+        },
+        {
+            "day": "Thursday",
+            "periods": [
+                {
+                    "time": "10:00 AM",
+                    "subject": "Physics",
+                    "room": "Lab 1"
+                },
+                {
+                    "time": "11:00 AM",
+                    "subject": "Chemistry",
+                    "room": "Lab 3"
+                }
+            ]
+        },
+        {
+            "day": "Friday",
+            "periods": [
+                {
+                    "time": "10:00 AM",
+                    "subject": "Project Work",
+                    "room": "Lab 2"
+                },
+                {
+                    "time": "02:00 PM",
+                    "subject": "Sports",
+                    "room": "Ground"
+                }
+            ]
+        }
+    ]
+}

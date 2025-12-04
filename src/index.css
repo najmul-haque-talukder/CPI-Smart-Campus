@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4f46e5;
+  --color-secondary: #9333ea;
+  --color-accent: #f59e0b;
+
+  /* Font families */
+  --font-sans: 'Space Grotesk', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+  --font-bangla: 'Hind Siliguri', system-ui, sans-serif;
+  --font-english: 'Space Grotesk', system-ui, sans-serif;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-white/70 dark:bg-gray-900/70 backdrop-blur-md border-b border-white/20 dark:border-gray-700/30;
+  }
+
+  .glass-sidebar {
+    @apply bg-white/70 dark:bg-gray-900/70 backdrop-blur-md border-r border-white/20 dark:border-gray-700/30;
+  }
+
+  /* Bangla text styling */
+  .font-bangla {
+    font-family: 'Hind Siliguri', system-ui, sans-serif;
+  }
+
+  /* English text styling */
+  .font-english {
+    font-family: 'Space Grotesk', system-ui, sans-serif;
+  }
+}
+
+body {
+  @apply bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-white transition-colors duration-300;
+  font-family: 'Space Grotesk', 'Hind Siliguri', system-ui, -apple-system, sans-serif;
+}
+
+/* Auto-detect and apply fonts based on Unicode ranges */
+@supports (font-family: 'Hind Siliguri') {
+
+  /* Bangla Unicode range: U+0980-09FF */
+  *:lang(bn),
+  *[lang="bn"] {
+    font-family: 'Hind Siliguri', system-ui, sans-serif !important;
+  }
+}

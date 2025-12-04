@@ -1,0 +1,23 @@
+[
+    {
+        "id": 1,
+        "title": "Mid-Term Exam Schedule",
+        "date": "2025-12-02",
+        "department": "All",
+        "content": "The mid-term examinations will commence from 20th December. Please check the notice board for detailed schedule."
+    },
+    {
+        "id": 2,
+        "title": "Holiday Announcement",
+        "date": "2025-12-01",
+        "department": "All",
+        "content": "The campus will remain closed on 25th December for Christmas."
+    },
+    {
+        "id": 3,
+        "title": "Library Book Return",
+        "date": "2025-11-30",
+        "department": "Computer Science",
+        "content": "All students are requested to return borrowed books before the semester break."
+    }
+]

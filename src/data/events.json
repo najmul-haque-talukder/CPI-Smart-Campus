@@ -1,0 +1,26 @@
+[
+    {
+        "id": 1,
+        "title": "Project ShowCase Ideathon 2025",
+        "date": "2025-12-04",
+        "location": "CPI Auditorium",
+        "description": "A campus-wide event for showcasing innovation.",
+        "category": "Academic"
+    },
+    {
+        "id": 2,
+        "title": "Annual Sports Meet",
+        "date": "2025-12-15",
+        "location": "College Ground",
+        "description": "Inter-departmental sports competition.",
+        "category": "Sports"
+    },
+    {
+        "id": 3,
+        "title": "Guest Lecture on AI",
+        "date": "2025-12-10",
+        "location": "Seminar Hall",
+        "description": "Expert talk on the future of Artificial Intelligence.",
+        "category": "Workshop"
+    }
+]
